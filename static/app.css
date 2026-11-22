@@ -181,7 +181,7 @@ label { font-size: .9375rem; }
 .quest-title a:hover { text-decoration: underline; color: var(--ink); }
 .objective { margin-top: 8px; display: flex; align-items: center; gap: 8px; font-weight: 700; color: var(--marker-ink); }
 .objective.is-bad { color: var(--bad); }
-.sep { display: inline-block; width: 3px; height: 3px; margin: 0 .5em; vertical-align: middle; background: var(--rule-2); font-size: 0; }
+.sep { display: inline-block; width: 3px; height: 3px; margin: 0 7px; vertical-align: middle; background: var(--rule-2); font-size: 0; }
 
 .qnum-inline { display: none; }
 .ics { display: inline-flex; align-items: center; gap: 4px; min-height: 40px; padding: 0 8px; font-size: .8125rem; font-weight: 600; color: var(--ink-2); text-decoration: none; border-radius: var(--r); }
